@@ -1,0 +1,54 @@
+@import "tailwindcss";
+
+@theme {
+  --color-void: #0a0a0f;
+  --color-void-light: #12121a;
+  --color-void-card: #16161f;
+  --color-void-hover: #1c1c28;
+  --color-border: #2a2a3a;
+  --color-border-light: #3a3a4e;
+  --color-signal: #FF6B2B;
+  --color-signal-dim: rgba(255, 107, 43, 0.15);
+  --color-signal-border: rgba(255, 107, 43, 0.4);
+  --color-text: #9ca3af;
+  --color-text-bright: #e5e7eb;
+  --color-text-head: #f3f4f6;
+  --font-grotesk: 'Space Grotesk', system-ui, sans-serif;
+  --font-mono: 'Space Mono', ui-monospace, monospace;
+  --font-inter: 'Inter', system-ui, sans-serif;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: var(--color-void);
+  color: var(--color-text);
+  font-family: var(--font-inter);
+  font-size: 15px;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+::selection {
+  background: var(--color-signal);
+  color: #fff;
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--color-void);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-border);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-border-light);
+}
